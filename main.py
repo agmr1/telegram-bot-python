@@ -9,7 +9,7 @@ from youtubesearchpython import VideosSearch
 import uuid
 from bs4 import BeautifulSoup as bs
 
-API_TOKEN = ""
+API_TOKEN = os.getenv("API_TOKEN")
 bot = telebot.TeleBot(API_TOKEN)
 usrnm = bot.get_me().username
 
